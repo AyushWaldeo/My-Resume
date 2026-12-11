@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#fff6f3">
+  <title>A surprise website 💙</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="background-grid"></div>
+  <header class="site-header">
+    <a class="logo" href="#" id="homeLink"><span class="logo-icon">鈴</span> a little surprise</a>
+    <div class="header-actions">
+      <button class="icon-button" id="musicButton" title="Play or pause music" aria-label="Play music">♫ <span>Music</span></button>
+      <button class="icon-button" id="editButton" title="Personalize this website">✎ <span>Edit page</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="page active" id="welcome">
+      <div class="gingham-frame welcome-frame">
+        <div class="ribbon">A SPECIAL DELIVERY FOR YOU</div>
+        <div class="dora-orbit" aria-hidden="true"><div class="robot-face"><span class="eyes">• •</span><span class="nose"></span><span class="whiskers">⌁</span><span class="mouth">◡</span><span class="collar">🔴</span></div></div>
+        <p class="kicker">I made something just for you...</p>
+        <h1>Do you wanna<br>see your surprise?</h1>
+        <p class="muted">A little website, filled with a lot of love.</p>
+        <div class="button-line">
+          <button class="pill-button red" id="yesButton">YES! 💗</button>
+          <button class="pill-button white" id="noButton">NO 🙈</button>
+        </div>
+        <p class="microcopy" id="welcomeMessage">Choose carefully... hehe!</p>
+      </div>
+    </section>
+
+    <section class="page" id="tease">
+      <div class="gingham-frame compact-frame">
+        <div class="dora-orbit grumpy" aria-hidden="true"><div class="robot-face"><span class="eyes">• •</span><span class="nose"></span><span class="whiskers">⌁</span><span class="mouth">︵</span><span class="collar">🔴</span></div></div>
+        <p class="kicker">HEY YOU!</p>
+        <h1>How dare you<br>make me wait?!</h1>
+        <p class="muted">I'm only teasing. Your surprise is ready! ✨</p>
+        <button class="pill-button red" data-page="presents">Okay, show me! →</button>
+      </div>
+    </section>
+
+    <section class="page" id="presents">
+      <div class="section-title">
+        <p class="kicker">THREE LITTLE SURPRISES</p>
+        <h2>Each gift has something for you</h2>
+        <p>Tap a gift box to open it. There's a little something inside each one.</p>
+      </div>
+      <div class="present-grid">
+        <button class="present" data-open="letter"><span class="gift-art">🎁</span><strong>A letter</strong><small>A note from my heart</small></button>
+        <button class="present" data-open="memories"><span class="gift-art">🎀</span><strong>Memories</strong><small>Our favourite moments</small></button>
+        <button class="present" data-open="cake"><span class="gift-art">🎂</span><strong>A birthday wish</strong><small>Make a wish!</small></button>
+      </div>
+      <div class="center-actions"><button class="pill-button white" data-page="welcome">← Start over</button><button class="pill-button red" data-page="cake">Continue →</button></div>
+    </section>
+
+    <section class="page" id="cake">
+      <div class="gingham-frame cake-frame">
+        <p class="kicker">TODAY IS ALL ABOUT YOU</p>
+        <h1>Happy Birthday<span class="sparkle"> ✨</span></h1>
+        <p class="muted">Make a wish. You deserve all the beautiful things.</p>
+        <div class="cake-scene">
+          <div class="flames" id="flames"><i></i><i></i><i></i></div>
+          <div class="cake-plate"></div>
+          <div class="cake-body"><div class="frosting"></div><div class="cake-face">•ᴗ•</div></div>
+        </div>
+        <button class="pill-button red" id="blowButton">Blow out the candles 🕯️</button>
+        <p class="microcopy" id="cakeMessage">Take a deep breath and make a wish!</p>
+        <button class="plain-link" data-page="letter">Read your letter →</button>
+      </div>
+    </section>
+
+    <section class="page" id="letter">
+      <article class="letter-sheet">
+        <div class="paper-pin">📌</div>
+        <p class="kicker">A NOTE JUST FOR YOU</p>
+        <h2>My dear <span data-recipient>bestie</span>,</h2>
+        <div class="letter-copy" id="letterCopy"> Hii Cutie! 💙
+
+I hope your life is full of laughter, your favourite food, unexpected little surprises, and all the happiness you deserve.
+
+Thank you for being you. I'm grateful for every memory, every silly moment, and every conversation. Keep smiling, keep dreaming, and never forget how special you are.
+
+Wishing you the most wonderful year ahead. You deserve the world!
+
+With lots of love,</div>
+        <p class="signature" id="signature">Someone who loves you ♡</p>
+        <div class="center-actions"><button class="pill-button white" data-page="presents">← Gifts</button><button class="pill-button red" data-page="memories">Our memories →</button></div>
+      </article>
+    </section>
+
+    <section class="page" id="memories">
+      <div class="section-title">
+        <p class="kicker">LITTLE MOMENTS, BIG FEELINGS</p>
+        <h2>Our memories 📸</h2>
+        <p>Upload your favourite pictures to make this surprise truly yours.</p>
+      </div>
+      <div class="upload-row">
+        <label class="upload-button">＋ Add your photos<input type="file" id="photoPicker" accept="image/*" multiple></label>
+        <span class="microcopy">Photos are saved only in this browser on this device.</span>
+      </div>
+      <div class="photo-wall" id="photoWall">
+        <div class="memory-note"><span>🌷</span><p>Every picture tells a story.</p></div>
+        <div class="memory-note"><span>📷</span><p>Add a moment you never want to forget.</p></div>
+        <div class="memory-note"><span>💌</span><p>The best memories are made together.</p></div>
+      </div>
+      <div class="center-actions"><button class="pill-button white" data-page="letter">← Letter</button><button class="pill-button red" data-page="final">One last thing →</button></div>
+    </section>
+
+    <section class="page" id="final">
+      <div class="gingham-frame final-frame">
+        <div class="celebrate">🎉 💙 🎉</div>
+        <p class="kicker">A WISH FOR YOUR NEW YEAR</p>
+        <h1>May all the good things you've been waiting for finally find you this year!</h1>
+        <p class="muted">Keep being your wonderful self. The world is brighter with you in it.</p>
+        <div class="heart">♥</div>
+        <button class="pill-button red" id="replayButton">Replay the surprise ↻</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with <span>♥</span>, just for you.</footer>
+
+  <audio id="birthdayAudio" loop>
+    <source src="birthday-song.mp3" type="audio/mpeg">
+  </audio>
+
+  <dialog id="editorDialog" class="editor-dialog">
+    <form method="dialog" id="editorForm">
+      <div class="dialog-heading"><div><p class="kicker">MAKE IT PERSONAL</p><h2>Edit your surprise</h2></div><button class="close-dialog" value="cancel" aria-label="Close">×</button></div>
+      <label>Birthday person's name<input id="nameInput" maxlength="35" placeholder="e.g. Ananya"></label>
+      <label>Your name / signature<input id="senderInput" maxlength="45" placeholder="e.g. Your favourite person"></label>
+      <label>Your personal letter<textarea id="messageInput" rows="7" maxlength="1200"></textarea></label>
+      <p class="editor-help">Your edits are saved in this browser. You can change them any time.</p>
+      <button class="pill-button red save-button" id="saveEdits" value="save">Save changes ✓</button>
+    </form>
+  </dialog>
+
+  <div class="toast" id="toast" role="status"></div>
+  <script src="script.js"></script>
+</body>
+</html>
